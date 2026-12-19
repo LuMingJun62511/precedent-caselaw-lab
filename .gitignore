@@ -1,0 +1,17 @@
+# downloaded / large data (fetch with scripts/)
+data/aita_subset.csv
+data/cfever/
+data/afd/
+data/*.zip
+data/*.part
+data/raw/
+
+# LLM run outputs
+results/llm_*.jsonl
+results/llm_*.summary.json
+
+# python / env
+__pycache__/
+*.pyc
+.venv/
+.env
